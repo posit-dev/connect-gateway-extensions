@@ -633,7 +633,7 @@ def peer_table(df: pd.DataFrame, kind: str, sel: str | None, sort: str, desc: bo
             ui.tags.td(
                 ui.span(ui.span(class_="pt-bar", style=f"width:{100 * spend / top:.1f}%"),
                         class_="pt-track"),
-                ui.span(fmt_usd(spend)), class_="pt-spend"),
+                ui.span(fmt_usd(spend), class_="pt-amt"), class_="pt-spend"),
             ui.tags.td(str(model) if pd.notna(model) else DASH),
             class_="pt-row" + (" pt-sel" if str(k) == sel else ""),
             onclick=f"Shiny.setInputValue('pf_row', {str(k)!r}, {{priority: 'event'}})",
