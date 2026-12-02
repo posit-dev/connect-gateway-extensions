@@ -274,8 +274,9 @@ body.drawer-open .filter-drawer {
 .peer-table .pt-name { margin-right: 8px; }
 .peer-table .versus { font-size: 0.7rem; padding: 0 6px; }
 .peer-table .pt-spend { display: flex; align-items: center; justify-content: flex-end; gap: 8px; }
-.pt-track { width: 70px; height: 6px; border-radius: 3px; background: var(--track); overflow: hidden;
+.pt-track { flex: none; width: 70px; height: 6px; border-radius: 3px; background: var(--track); overflow: hidden;
   display: inline-flex; }
+.pt-amt { min-width: 7ch; text-align: right; font-variant-numeric: tabular-nums; }
 .pt-bar { height: 100%; background: var(--accent); border-radius: 3px; }
 
 
